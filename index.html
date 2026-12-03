@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="mainpage hidden" id="mainpage">
+        <h1>ToDoリスト</h1>
+        <main>
+            <div class="inputdiv">
+                <input type="text" id="textinput" class="textinput" placeholder="やることを入力...">
+                <button id="addbtn" class="addbtn">＋追加</button>
+            </div>
+            <div class="alert" id="alert"></div>
+            <div class="todolist" id="todolist"></div>
+        </main>
+    </div>
+
+
+    <div id="loginpage" class="loginpage">
+        <h2>ログイン</h2>
+        <input type="text" class="loginId" id="loginId" placeholder="ログインID">
+        <input type="password" class="loginPsw" id="loginPsw" placeholder="パスワード">
+        <div class="loginText" id="loginText"></div>
+        <button class="loginBtn" id="loginBtn">ログイン</button>
+        <button class="createBtn" id="createBtn">＋新規登録</button>
+    </div>
+
+
+    <div id="createpage" class="createpage hidden">
+        <h2>新規登録</h2>
+        <input type="text" class="createId" id="createId" placeholder="新しいログインID">
+        <input type="password" class="createPsw" id="createPsw" placeholder="新しいパスワード">
+        <div class="createText" id="createText"></div>
+        <button class="createBtn2" id="createBtn2">アカウント作成</button>
+        <button class="backBtn" id="backBtn">戻る</button>
+    </div>
+
+
+    <button id="logoutBtn" class="logoutBtn">ログアウト</button>
+
+    <script src="app.js" type="module"></script>
+</body>
+
+</html>

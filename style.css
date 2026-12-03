@@ -1,0 +1,181 @@
+/*------共通部分------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none !important;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.logoutBtn {
+    background-color: #818181;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+
+/*------メインページ------*/
+.inputdiv {
+    display: flex;
+    gap: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.addbtn {
+    background-color: #28a745;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.3rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.textinput {
+    flex: 1;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.todolist {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.todolist div {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+}
+
+.todolist div button {
+    background-color: white;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.8rem;
+}
+
+
+/*------ログインページ------*/
+.loginpage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.loginpage input {
+    width: 300px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.loginpage button {
+    color: white;
+    width: 300px;
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.loginBtn {
+    background-color: #f500a3;
+}
+
+.createBtn {
+    background-color: #28a745;
+}
+
+
+/*------新規登録ページ------*/
+.createpage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.createpage input {
+    width: 300px;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.createpage button {
+    color: white;
+    width: 300px;
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.createBtn2 {
+    background-color: #28a745;
+}
+
+.backBtn {
+    background-color: #818181;
+}
+
+
+/*------レスポンシブデザイン------*/
+@media screen and (max-width: 768px) {
+    .inputdiv {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .todolist {
+        padding: 0 ;
+    }
+
+    .todolist div {
+        width: 100%;
+        padding: 1rem;
+    }
+}
