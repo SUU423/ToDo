@@ -126,6 +126,10 @@ body {
     background-color: #28a745;
 }
 
+.googleBtn {
+    background-color: #4285F4;
+    margin-top: 10px;
+}
 
 /*------新規登録ページ------*/
 .createpage {
